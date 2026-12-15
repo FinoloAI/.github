@@ -1,73 +1,61 @@
 # 🌐 Welcome to FinoloAI
 
-🚀 **Empowering Smarter Investments with AI & ML**
+🚀 **Understand the risk in your portfolio, with quantitative models you can inspect.**
 
-FinoloAI is a smart, AI-driven investment platform designed to help users make informed financial decisions. We harness the power of machine learning, deep learning, and real-time market data to provide personalized investment recommendations, volatility assessments, and market condition analysis.
-
-Our mission is to **democratize intelligent investing** and make financial growth accessible to everyone.
-
----
-
-## 🧠 What We Do
-
-FinoloAI leverages advanced AI/ML technologies to:
-
-- 📈 Recommend optimal stocks and ETFs based on personalized financial goals and risk appetite
-- 🔍 Analyze real-time market conditions using NLP and predictive analytics
-- ⚠️ Detect and quantify volatility for smarter decision-making
-- 💼 Help users build diversified, risk-aware investment portfolios
-- 🧮 Use LSTM and other DL models for time-series financial forecasting
+Finolo AI is an open-source portfolio risk analytics platform for Indian investors. It connects to a user's
+Groww account (read-only) and measures their holdings with market beta, GARCH(1,1) volatility and
+LSTM-based volatility models. It also offers a screener the user drives and a Strategy Lab that replays the
+models on past markets.
 
 ---
 
+## 🧠 What Finolo does
 
+- 📊 **Portfolio risk analytics**: beta, realised and GARCH volatility, Sharpe ratio, max drawdown, per-holding risk share, correlation heatmap and sector mix, compared with NIFTY 50
+- 🔍 **User-driven screener**: filter NIFTY 50 stocks by historical risk and return, with your own filters and sort order
+- 🧪 **Strategy Lab**: fit the Beta / GARCH / LSTM models on a past window (e.g. the 2022 bear phase) and measure what each selection rule actually returned next
+- 📚 **Transparent methodology**: every metric is documented and the research code is public
 
-## 🛠️ Tech Stack
-
-- **Frontend**: React.js, Streamlit, TailwindCSS
-- **Backend**: Python (FastAPI/Flask), Node.js (optional)
-- **AI/ML**: Scikit-learn, TensorFlow, Keras, XGBoost
-- **Data**: PostgreSQL, MongoDB, Alpha Vantage, Yahoo Finance APIs
-- **DevOps**: Docker, GitHub Actions, AWS, GCP
-
----
-
-## 🤝 Get Involved
-
-We welcome developers, data scientists, and fintech enthusiasts to contribute to FinoloAI!
-
-- 🐛 Report bugs
-- 🌟 Star and fork our repos
-- 💬 Join discussions
-- 📥 Open pull requests with improvements or new ideas
-
-Check out the [CONTRIBUTING.md](https://github.com/FinoloAI/FinoloAI/blob/main/CONTRIBUTING.md) guide in our main repo for details.
+> ⚖️ Finolo is an educational analytics tool. It is **not** registered with SEBI as an investment adviser or
+> research analyst and does not give buy/sell/hold recommendations, ratings or price forecasts.
+> Market-wide data is delayed as SEBI requires for educational content.
 
 ---
 
+## 📦 Repositories
 
+| Repo | What's inside |
+|---|---|
+| [**finoloai-ml**](https://github.com/FinoloAI/finoloai-ml) | `finolo-engine`: beta, GARCH, LSTM volatility, portfolio analytics, screener and backtests, plus the original research scripts and data |
+| [**finoloai-app**](https://github.com/FinoloAI/finoloai-app) | FastAPI backend: accounts, Groww integration (encrypted credentials), analytics API, background worker |
+| [**finoloai-dashboard**](https://github.com/FinoloAI/finoloai-dashboard) | Next.js web app: portfolio risk dashboard, screener, Strategy Lab, methodology |
+| [**finoloai-infra**](https://github.com/FinoloAI/finoloai-infra) | Docker Compose, Caddy (HTTPS), deploy and backup scripts, CI/CD |
+
+---
+
+## 🛠️ Tech stack
+
+- **Frontend**: Next.js 16, React 19, TypeScript, Tailwind CSS v4, Recharts
+- **Backend**: Python 3.12, FastAPI, SQLAlchemy, Alembic, PostgreSQL
+- **Models**: NumPy, pandas, statsmodels-style OLS, `arch` (GARCH), scikit-learn, TensorFlow/Keras (LSTM)
+- **Data**: Groww Trade API (holdings), Yahoo Finance (prices)
+- **DevOps**: Docker, GitHub Actions, GitHub Container Registry, Caddy
+
+---
+
+## 🤝 Get involved
+
+We welcome developers, data scientists and fintech enthusiasts!
+
+- 🐛 Report bugs with an issue in the relevant repo
+- 🔐 Report security issues privately (see [SECURITY.md](https://github.com/FinoloAI/.github/blob/main/SECURITY.md))
+- 📥 Open pull requests (see [CONTRIBUTING.md](https://github.com/FinoloAI/.github/blob/main/CONTRIBUTING.md))
+- 🌟 Star the repos you find useful
+
+---
 
 ## 📜 License
 
-All code and content is licensed under the [MIT License](https://github.com/FinoloAI/FinoloAI/blob/main/LICENSE), unless otherwise noted.
+All code is released under the MIT License (see each repository's `LICENSE`), unless noted otherwise.
 
----
-
-### 🚀 Let's build the future of investing — together.
-
-
-
-<!--
-**FinoloAI/FinoloAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Let's make investing more transparent, together.
